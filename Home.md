@@ -20,3 +20,4 @@ Team members:
 ### Phase 2
 * Set up [test environment](http://restobook.azurewebsites.net/) and uploaded project there (in whatever state it is)
 * Started project development
+* Set up database connection ([data saving to db enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas))
