@@ -67,8 +67,6 @@ For tasks division and assigning we will be using git issue tracker system.
 
 ### Usage of development technics
 * [Connection with database enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
-* [Database data presentation (incl. JOIN)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
-* [Aggregated data presentation (i.e GROUP BY)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas)
 
 ## Phase 3
 
@@ -85,6 +83,8 @@ For tasks division and assigning we will be using git issue tracker system.
 * [Authentification](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (Olga)
 * [Data push](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine)
 * [Ajax](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)
+* [Database data presentation (incl. JOIN)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
+* [Aggregated data presentation (i.e GROUP BY)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas)
 
 ## Phase 4
 
