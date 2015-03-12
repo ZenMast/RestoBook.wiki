@@ -28,6 +28,7 @@
 * Olga Stepanova - testing, front-end, back-end
 * Julia Sannikova - front-end
 * Roman Shumailov - back-end
+
 No team lead because everyone is irresponsible
 
 # Task management
