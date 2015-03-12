@@ -22,3 +22,4 @@ Team members:
 * Started project development
 * Set up database connection ([data saving to db enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas))
 * [HTML validates](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus)
+* Kujundus, sisu ja loogika eraldatud
