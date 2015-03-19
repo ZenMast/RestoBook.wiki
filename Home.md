@@ -20,7 +20,12 @@ Team members:
 ### Phase 2
 * Set up [test environment](http://restobook.azurewebsites.net/) and uploaded project there (in whatever state it is)
 * Started project development
-* Set up database connection ([data saving to db enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas))
 * [HTML validates](http://validator.w3.org/check?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&charset=%28detect+automatically%29&doctype=Inline&group=0)
 * [CSS validates (except bootstrap and 3rd party css libraries)](http://jigsaw.w3.org/css-validator/validator?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)
 * Kujundus, sisu ja loogika eraldatud
+
+### Phase 3
+* [Javascript(sign up form prefill with facebook data)] 
+* Kujundus, sisu ja loogika eraldatud
+* [CSS validates (except bootstrap and 3rd party css libraries)](http://jigsaw.w3.org/css-validator/validator?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)
+* Set up database connection ([data saving to db enabled]
