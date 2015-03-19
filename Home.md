@@ -29,3 +29,4 @@ Team members:
 * [Javascript(sign up form prefill with facebook data)] 
 * Kujundus, sisu ja loogika eraldatud
 * [CSS validates (except bootstrap and 3rd party css libraries)](http://jigsaw.w3.org/css-validator/validator?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)
+* [HTML validates]
