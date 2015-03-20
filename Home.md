@@ -14,8 +14,8 @@ Team members:
 
 ### Phase 1
 * Every team member added file to the code repo and edited another team member's file.
-* Designed [prototype](https://github.com/devaolga/BronRest/wiki/Prototype)
-* Designed [project plan](https://github.com/devaolga/BronRest/wiki/Plan)
+* Designed [prototype](https://github.com/ZenMast/RestoBook/wiki/Prototype)
+* Designed [project plan](https://github.com/ZenMast/RestoBook/wiki/Plan)
 
 ### Phase 2
 * Set up [test environment](http://restobook.azurewebsites.net/) and uploaded project there (in whatever state it is)
