@@ -1,1 +1,1 @@
-![Database ER Diagram](/home/shumailovr/Pictures/Selection_023.png)
+![Database ER Diagram](http://kodu.ut.ee/~zen_mast/RestoBook/Selection_023.png)
