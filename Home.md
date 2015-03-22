@@ -34,3 +34,4 @@ Team members:
     * JOIN operation present (class TableSearch.php, line 55)
     * Aggregation by COUNT present (class RestaurantSearch.php, line 45)
 * Kujundus, sisu ja loogika eraldatud
+* [Ajax usage](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)
