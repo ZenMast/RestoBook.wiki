@@ -12,7 +12,7 @@
 ### Work done
 
 * Made javascript files load as needed, not all at once
-* Added [smart resources reload](http://www.yiiframework.com/extension/yii2-resource-smart-load/), this makes webapp to only load necessary .js and .css files first time, if client already has those, they are not being reloaded.
+* Added [smart resources reload](http://www.yiiframework.com/extension/yii2-resource-smart-load/), this makes webapp to only load necessary .js and .css files first time, if client already has those, they are not being reloaded. Due to this modification, first time loading may be slow, but latter are much faster.
 
 ### Result
 
