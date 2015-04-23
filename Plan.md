@@ -48,26 +48,26 @@ For tasks division and assigning we will be using git issue tracker system.
 * [CSS validation (1p)](https://courses.cs.ut.ee/2015/vl/spring/Main/Kehtivus)
 * Design, content, JavaScript, server-side, database must be separated (1p)
 * Follow [MVC](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern
-* [POST, GET, PUT, HEAD etc. proper usage](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
+* [POST, GET, PUT, HEAD etc. proper usage (1p)](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 * [URIs proper usage](https://courses.cs.ut.ee/2015/vl/spring/Main/API)
 * Try to develop in a way that main functionality will work without JavaScript on every phase
 
 ## Phase 1
-* Git repository set up
-* Prototype
+* Git repository set up(1p)
+* Prototype(1p)
 
 ## Phase 2
 
 ### General
-* Project plan
-* Project set up in test environment (Windows Azure server)
+* Project plan(1.2p if done in Phase1)
+* Project set up in test environment (Windows Azure server)(1p)
 * Database is designed
 
 ### Functional
 * Project development started
 
 ### Usage of development technics
-* [Connection with database enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
+* [Connection with database enabled](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)(1p)
 
 ## Phase 3
 
@@ -81,11 +81,11 @@ For tasks division and assigning we will be using git issue tracker system.
 
 ### Usage of development technics
 * JavaScript usage (Olga)
-* [Authentification](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (Olga)
-* [Data push](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine)
-* [Ajax](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)
-* [Database data presentation (incl. JOIN)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)
-* [Aggregated data presentation (i.e GROUP BY)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas)
+* [Authentification](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) (Olga)(1.2p)
+* [Data push](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine)(1p)
+* [Ajax](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)(1.2p)
+* [Database data presentation (incl. JOIN)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas) (Roman)(1.2p)
+* [Aggregated data presentation (i.e GROUP BY)](https://courses.cs.ut.ee/2015/vl/spring/Main/Andmebaas)(1.2p)
 
 ## Phase 4
 
@@ -98,8 +98,8 @@ For tasks division and assigning we will be using git issue tracker system.
 ### Usage of development technics
 * [Partial disconnected usage](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline)
 * [Optimization](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (caching of restaurants' info, PHP)
-* [Ajax viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (bookmarks)
-* Meldimine (Pärast sisselogimist suunatakse kasutajat lehele, kuhu ta minna soovis
+* [Ajax viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (bookmarks)(1p)
+* Meldimine (Pärast sisselogimist suunatakse kasutajat lehele, kuhu ta minna soovis.(1p)
 * Data available only to those logged in must exist
 
 ## Phase 5
