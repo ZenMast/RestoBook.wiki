@@ -96,8 +96,8 @@ For tasks division and assigning we will be using git issue tracker system.
 * Implement 3rd phase booking confirmation page (APC cache)
 
 ### Usage of development technics
-* [Partial disconnected usage](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline)
-* [Optimization](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (caching of restaurants' info, PHP)
+* [Partial disconnected usage](https://courses.cs.ut.ee/2015/vl/spring/Main/Offline)(1p)
+* [Optimization](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) (caching of restaurants' info, PHP)(1p)
 * [Ajax viited](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX) (bookmarks)(1p)
 * Meldimine (Pärast sisselogimist suunatakse kasutajat lehele, kuhu ta minna soovis.(1p)
 * Data available only to those logged in must exist
