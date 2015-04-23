@@ -59,7 +59,7 @@ For tasks division and assigning we will be using git issue tracker system.
 ## Phase 2
 
 ### General
-* Project plan(1.2p if done in Phase1)
+* Project plan(1.2p done in Phase1)
 * Project set up in test environment (Windows Azure server)(1p)
 * Database is designed
 
