@@ -25,6 +25,9 @@ Team members:
 * Kujundus, sisu ja loogika eraldatud
 * Authorization
 
+#### Functional
+* Authentication implemented
+
 ### Phase 3
 * Javascript(sign up form prefill with facebook data)
 * [Authentication with facebook](https://courses.cs.ut.ee/2015/vl/spring/Main/Autentimine) 
@@ -45,3 +48,14 @@ Team members:
 * [Data push - long polling on bookings page](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine) 
 * Meldimine
 * [AJAX bookmarks](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX). Implemeted using [pjax](https://github.com/yiisoft/jquery-pjax) on [bookings management page](http://restobook.azurewebsites.net/index.php?r=booking%2Findex)
+
+### Phase 5
+* [CSS validates (except bootstrap and 3rd party css libraries)](http://jigsaw.w3.org/css-validator/validator?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)
+* [HTML validates](http://validator.w3.org/check?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&charset=%28detect+automatically%29&doctype=Inline&group=0)
+#### Functional
+* Updated app interface
+* Main page with restaurants grid layout implemented (restaurants are clickable)
+* Restaurants filtering on main page implemented
+* Admin management implemented
+* Booking pages along with functionality implemented
+* Data autofill if user is logged in implemented
