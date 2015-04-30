@@ -18,6 +18,7 @@ Team members:
 * Create repository github(1p)
 * Presentation(0.5p)
 *Summary:2.5p
+
 ### Phase 2
 * Designed [project plan](https://github.com/ZenMast/RestoBook/wiki/Plan)(1.2p done in Phase 1)
 * Set up [test environment](http://restobook.azurewebsites.net/) and uploaded project there (in whatever state it is)(1p)
