@@ -53,8 +53,8 @@ Team members:
 * [HTML validates](http://validator.w3.org/check?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&charset=%28detect+automatically%29&doctype=Inline&group=0)(1p)
 * Kujundus, sisu ja loogika eraldatud(1p)
 * [Data push - long polling on bookings page](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine)(1p)
-* Meldimine
-* [AJAX bookmarks](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX). Implemeted using [pjax](https://github.com/yiisoft/jquery-pjax) on [bookings management page](http://restobook.azurewebsites.net/index.php?r=booking%2Findex)
+* Meldimine(1p)
+* [AJAX bookmarks](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX). Implemeted using [pjax](https://github.com/yiisoft/jquery-pjax) on [bookings management page](http://restobook.azurewebsites.net/index.php?r=booking%2Findex)(1p)
 
 ### Phase 5
 * [Load Test](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) -  [report](https://github.com/ZenMast/RestoBook/wiki/Load-test-report)
