@@ -78,7 +78,7 @@ Team members:
 * [HTML validates](http://validator.w3.org/check?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&charset=%28detect+automatically%29&doctype=Inline&group=0)(1p)
 * [Automated Test](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) -  [report](http://kodu.ut.ee/~zen_mast/RestoBook/TestReport.html). Selenium based, reporting made using ExtentReports. (1p)
 * Kujundus, sisu ja loogika eraldatud(1p)
-* Summary:
+* Summary:4p
 
 #### Functional
  * Nothing
