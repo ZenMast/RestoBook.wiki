@@ -74,9 +74,11 @@ Team members:
 * Data autofill if user is logged in implemented
 
 ### Phase 6
-* [CSS validates (except bootstrap and 3rd party css libraries)](http://jigsaw.w3.org/css-validator/validator?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)
-* [HTML validates](http://validator.w3.org/check?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&charset=%28detect+automatically%29&doctype=Inline&group=0)
-* [Automated Test](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) -  [report](http://kodu.ut.ee/~zen_mast/RestoBook/TestReport.html). Selenium based, reporting made using ExtentReports.
+* [CSS validates (except bootstrap and 3rd party css libraries)](http://jigsaw.w3.org/css-validator/validator?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&profile=css3&usermedium=all&warning=1&vextwarning=&lang=en)(1p)
+* [HTML validates](http://validator.w3.org/check?uri=http%3A%2F%2Frestobook.azurewebsites.net%2F&charset=%28detect+automatically%29&doctype=Inline&group=0)(1p)
+* [Automated Test](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) -  [report] (1p)(http://kodu.ut.ee/~zen_mast/RestoBook/TestReport.html). Selenium based, reporting made using ExtentReports.
+* Kujundus, sisu ja loogika eraldatud(1p)
+* Summary:
 
 #### Functional
  * Nothing
