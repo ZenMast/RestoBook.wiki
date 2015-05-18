@@ -43,6 +43,8 @@ Team members:
     * Aggregation by COUNT present (class RestaurantSearch.php, line 45)
 * Kujundus, sisu ja loogika eraldatud(1p)
 * [Ajax usage](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX)(1.2p)
+* Presentation(1p)
+* Summary:10p
 
 ### Phase 4
 * [Webapp optimization](https://courses.cs.ut.ee/2015/vl/spring/Main/Optimeerimine) - [report](https://github.com/ZenMast/RestoBook/wiki/Webapp-optimization-report)
