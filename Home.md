@@ -55,6 +55,7 @@ Team members:
 * [Data push - long polling on bookings page](https://courses.cs.ut.ee/2015/vl/spring/Main/AndmeteSurumine)(1p)
 * Meldimine(1p)
 * [AJAX bookmarks](https://courses.cs.ut.ee/2015/vl/spring/Main/AJAX). Implemeted using [pjax](https://github.com/yiisoft/jquery-pjax) on [bookings management page](http://restobook.azurewebsites.net/index.php?r=booking%2Findex)(1p)
+* With javascript making changes in page by responding to user actions(1p)
 
 ### Phase 5
 * [Load Test](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) -  [report](https://github.com/ZenMast/RestoBook/wiki/Load-test-report)
