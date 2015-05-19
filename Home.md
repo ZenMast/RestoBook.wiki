@@ -80,7 +80,7 @@ Team members:
 * [Automated Test](https://courses.cs.ut.ee/2015/vl/spring/Main/Testid) -  [report](http://kodu.ut.ee/~zen_mast/RestoBook/TestReport.html). Selenium based, reporting made using ExtentReports. (1p)
 * Kujundus, sisu ja loogika eraldatud(1p)
 * Presentation(0.5p)
-* Summary:4p
+* Summary:4.5p
 
 #### Functional
  * Nothing
