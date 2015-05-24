@@ -94,5 +94,5 @@ Team members:
 * Back-Forward proper browser buttons
 * Use correctly POST, GET, PUT, HEAD etc
 * Use correctly URI
-* Functional
+* Functional points
 * Summary:
