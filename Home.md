@@ -92,7 +92,7 @@ Team members:
 * Support different devices, resolutions and browsers
 * Main functionality must work without JavaScript
 * Back-Forward proper browser buttons
-* Use correctly POST, GET, PUT, HEAD etc
-* Use correctly URI
+* [Correct HTTP requests usage (POST, GET, PUT, HEAD etc)] (https://tools.ietf.org/html/rfc2616#section-9)
+* [Correct URIs usage] (http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#requirements)
 * Functional points
 * Summary:
