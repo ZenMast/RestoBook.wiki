@@ -96,4 +96,4 @@ Team members:
 * [Correct URIs usage] (http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#requirements) (1p)
 * Functional points (5p)
 * Presentation(0.75p)
-* Summary:
+* Summary:17,75p
